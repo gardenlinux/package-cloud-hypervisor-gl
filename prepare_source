@@ -13,6 +13,6 @@ cp -r debian "$dir/src/"
 
 apply_patches
 
-version="52.1" # current obs base (do not change for rebuilds)
+version="54.0" # current obs base (do not change for rebuilds)
 version_suffix="+${DATE_OF_TAG}-1gl${version_increment}~bp1877"
 message="Update to $version $version_suffix"
