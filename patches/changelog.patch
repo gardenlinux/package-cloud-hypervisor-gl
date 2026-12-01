@@ -1,8 +1,21 @@
 diff --git a/debian/changelog b/debian/changelog
-index 2b3cf6b..38eb559 100644
+index 2b3cf6b..933ecab 100644
 --- a/debian/changelog
 +++ b/debian/changelog
-@@ -1,3 +1,11 @@
+@@ -1,3 +1,24 @@
++cloud-hypervisor-gl (54.0-1gl0~bp1877) stable unstable bionic focal impish jammy kinetic; urgency=low
++
++  * Bump patchset: v52 -> v54
++  * build: bump flake
++  * arch: fix clippy issues in CI
++  * fix beta clippy issues
++  * vmm: prepare removal of bdf_device serde workaround
++  * vmm: small fixes in vcpu_throttling.rs
++  * ci: remove unnecessary steps (+ enable MQ)
++  * build: Update dependencies
++  * Backport CI changes
++  * Backport move_bar() race condition fix
++
 +cloud-hypervisor-gl (52.1-1gl0~bp1877) stable unstable bionic focal impish jammy kinetic; urgency=low
 +
 +  * Cloud Hypervisor 52.1-1gl0~bp2150 renaming
